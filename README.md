@@ -62,6 +62,8 @@ I've done the Player sector.
 
 ### W10
 
+Act2.
+I've done the explosion VFXof the game during the class.
 
 ## Open-Source Assets
 ### W1

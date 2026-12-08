@@ -65,7 +65,7 @@ Act1.
 ![alt text](image.png)
 
 Act2.
-I've done the explosion VFXof the game and the  during the class.
+I've done the explosion VFX of the game during the class.
 
 ## Open-Source Assets
 ### W1
